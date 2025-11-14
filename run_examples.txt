@@ -1,0 +1,13 @@
+Examples of commands to compile and run (from project root):
+
+# compile
+javac -d out src/com/mycompany/greedy/Greedy.java src/com/mycompany/exact1/Exact1.java src/com/mycompany/cplex/cplex_1.java
+
+# run exact
+java -cp out com.mycompany.exact1.Exact1
+
+# run greedy
+java -cp out com.mycompany.greedy.Greedy
+
+# run cplex (requires cplex jars on classpath)
+java -cp "out:/path/to/cplex/cplex.jar:/path/to/cplex/concert.jar" com.mycompany.cplex.cplex_1
