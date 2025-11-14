@@ -1,8 +1,6 @@
 # Exact and Approximate methods to solve Knapsack problem
 **Course:** CCAI-311 — Optimization and Regression (2023)  
 **Project:** Exact and Approximate methods to solve Knapsack problem  
-**Authors:** Ryouf Alghamdi, Raghad Almutairi, Raneem Alkhathami
-
 ---
 
 ## Project summary
@@ -89,9 +87,4 @@ Example:
 - `Exact1` prints the DP table (for illustration), the optimal value, and which items were selected.
 - `Greedy` prints the selected items by the value/weight ratio and the approximate maximum value.
 - The provided sample input files are small and intended to test/verify functionality quickly.
-- If you want me to adapt the code to read different file paths, add unit tests, or convert to a Maven/Gradle project, tell me and I'll update the files.
 
----
-
-## Authors / Attribution
-Project original authors: Ryouf Alghamdi, Raghad Almutairi, Raneem Alkhathami. This package reconstructs and organizes the code from the submitted PDF into a ready-to-download project.
